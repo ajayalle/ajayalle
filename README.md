@@ -1,5 +1,7 @@
 # Hi, I'm Ajay Alle.
 
+[![Quality CI](https://github.com/ajayalle/ajayalle/actions/workflows/regression.yml/badge.svg?branch=main)](https://github.com/ajayalle/ajayalle/actions/workflows/regression.yml)
+
 **Aspiring AI/ML Engineer · Python & Software Development · Computer Vision**
 
 Building practical software and exploring the intersection of intelligent systems, electronics and automation.
