@@ -28,12 +28,14 @@ I'm a final-year Electronics and Communication Engineering student with a Diplom
 
 ## Selected repositories
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [Student Performance Analytics](https://github.com/ajayalle/student_performance_analytics) | CSV validation, descriptive analysis, grading and report generation | Python, Pandas, NumPy |
-| [Battery Test Bench Simulator](https://github.com/ajayalle/EDUNET) | Interactive educational simulation of battery pack behavior | Python, Streamlit, Plotly |
-| [Personal Portfolio](https://github.com/ajayalle/ajayalle-portfolio) | Personal website, project showcases and professional journey | HTML, CSS, JavaScript |
-| [MAP Bookstore](https://github.com/ajayalle/ai-workshop) | Frontend demo with search, category filtering and a simulated shopping cart | HTML, CSS, JavaScript |
+| Project | Description | Technologies | Quality checks |
+| --- | --- | --- | --- |
+| [Student Performance Analytics](https://github.com/ajayalle/student_performance_analytics) | CSV validation, descriptive analysis, grading and report generation | Python, Pandas, NumPy | [CI](https://github.com/ajayalle/student_performance_analytics/actions/workflows/regression.yml) |
+| [Battery Test Bench Simulator](https://github.com/ajayalle/EDUNET) | Interactive educational simulation of battery pack behavior | Python, Streamlit, Plotly | [CI](https://github.com/ajayalle/EDUNET/actions/workflows/regression.yml) |
+| [Personal Portfolio](https://github.com/ajayalle/ajayalle-portfolio) | Personal website, project showcases and professional journey | HTML, CSS, JavaScript | [CI](https://github.com/ajayalle/ajayalle-portfolio/actions/workflows/regression.yml) |
+| [MAP Bookstore](https://github.com/ajayalle/ai-workshop) | Frontend demo with search, category filtering and a simulated shopping cart | HTML, CSS, JavaScript | [CI](https://github.com/ajayalle/ai-workshop/actions/workflows/regression.yml) |
+
+Explore the [personal portfolio](https://ajayalle.vercel.app) and [bookstore demo](https://ai-workshop-beige.vercel.app). Each published repository includes setup instructions, regression tests and quality checks.
 
 ## Other academic projects
 
