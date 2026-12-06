@@ -1,80 +1,57 @@
-
 # Hi, I'm Ajay Alle.
 
-**Aspiring AI/ML Engineer | Python & Software Development | Computer Vision**
+**Aspiring AI/ML Engineer · Python & Software Development · Computer Vision**
 
-Building practical software, intelligent applications,
-and real-world systems.
+Building practical software and exploring the intersection of intelligent systems, electronics and automation.
 
-[Portfolio](https://ajayalle.vercel.app) |
-[LinkedIn](https://linkedin.com/in/alle-ajay)
+[Personal Portfolio](https://ajayalle.vercel.app) · [LinkedIn](https://linkedin.com/in/alle-ajay)
 
 ---
 
-## About Me
+## About me
 
-I'm a final-year Electronics and Communication
-Engineering student with a Diploma in Electrical
-Engineering and a strong interest in Artificial
-Intelligence, Machine Learning, and Software Development.
+I'm a final-year Electronics and Communication Engineering student with a Diploma in Electrical Engineering. My interests span artificial intelligence, software development and hardware–software integration. I develop my skills through hands-on projects, technical learning and problem-solving.
 
-I enjoy exploring the intersection of hardware,
-software, and intelligent automation through
-practical projects and problem-solving.
+## Technical focus
 
-## Technical Focus
-
-| Domain | Technologies & Interests |
+| Area | Technologies and interests |
 | --- | --- |
 | Programming | Python |
-| AI & ML | Machine Learning Fundamentals |
-| Computer Vision | OpenCV, MediaPipe |
-| Data Analytics | Pandas, NumPy |
-| IoT & Embedded | ESP32, Automation |
-| Cloud | Microsoft Azure Fundamentals |
+| AI & ML | Machine learning fundamentals |
+| Computer vision | OpenCV, MediaPipe |
+| Data analytics | Pandas, NumPy |
+| Web development | HTML, CSS, JavaScript |
+| IoT & embedded systems | ESP32, automation |
+| Cloud | Microsoft Azure fundamentals |
 
-## Selected Projects
+## Selected repositories
 
-### Gesture-Based Smart Home Automation
-Hand gesture recognition for controlling electrical
-appliances using Python, OpenCV, and MediaPipe.
+| Project | Description | Technologies |
+| --- | --- | --- |
+| [Student Performance Analytics](https://github.com/ajayalle/student_performance_analytics) | CSV validation, descriptive analysis, grading and report generation | Python, Pandas, NumPy |
+| [Battery Test Bench Simulator](https://github.com/ajayalle/EDUNET) | Interactive educational simulation of battery pack behavior | Python, Streamlit, Plotly |
+| [Personal Portfolio](https://github.com/ajayalle/ajayalle-portfolio) | Personal website, project showcases and professional journey | HTML, CSS, JavaScript |
+| [MAP Bookstore](https://github.com/ajayalle/ai-workshop) | Frontend demo with search, category filtering and a simulated shopping cart | HTML, CSS, JavaScript |
 
-### Wi-Fi-Based Attendance System
-Automated attendance using ESP32 and MAC address
-identification.
+## Other academic projects
 
-### Student Performance Analytics
-Exploring student performance data using Python,
-Pandas, and NumPy.
+- **Gesture-Based Smart Home Automation** — Hand gesture recognition for controlling electrical appliances using Python, OpenCV and MediaPipe.
+- **Wi-Fi-Based Attendance System** — Exploring automated attendance using ESP32 and MAC address identification.
 
-[View Repository](https://github.com/ajayalle/student_performance_analytics)
+Source repositories for these two projects are not linked here yet.
 
-### Personal Portfolio
-My engineering journey, technical skills,
-projects, and certifications.
+## Currently learning
 
-[Visit Portfolio](https://ajayalle.vercel.app)
+- Machine learning and data-driven application development
+- Software engineering fundamentals and Python problem-solving
+- Practical computer vision and intelligent automation
 
-## Currently Learning
+## Career interests
 
-- Artificial Intelligence and Machine Learning
-- Data-driven application development
-- Software engineering fundamentals
-- Programming and problem-solving
-
-## Career Interests
-
-- AI/ML Engineering
-- Python Development
-- Computer Vision
-- Data Analytics
-- Software Engineering
-
-## Connect With Me
-
-- [LinkedIn](https://linkedin.com/in/alle-ajay)
-- [Portfolio](https://ajayalle.vercel.app)
+Open to internship and entry-level opportunities in AI/ML engineering, Python development, computer vision, data analytics and software development.
 
 ---
+
+[Explore my portfolio](https://ajayalle.vercel.app) · [Connect on LinkedIn](https://linkedin.com/in/alle-ajay)
 
 **Learn. Build. Improve.**
