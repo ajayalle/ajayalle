@@ -1,7 +1,7 @@
 
 # Hi, I'm Ajay Alle.
 
-**Aspiring AI/ML Engineer | Software Developer**
+**Aspiring AI/ML Engineer | Python & Software Development | Computer Vision**
 
 Building practical software, intelligent applications,
 and real-world systems.
