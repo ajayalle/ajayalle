@@ -11,6 +11,6 @@ assert not any(line.rstrip() != line for line in text.splitlines()), "Trailing w
 for link in re.findall(r"\]\(([^)]+)\)", text):
     parsed = urlsplit(link)
     assert parsed.scheme == "https" and parsed.netloc, f"Expected HTTPS link: {link}"
-for project in ("student_performance_analytics", "EDUNET", "ajayalle-portfolio", "ai-workshop"):
+for project in ("student-performance-analytics", "battery-test-bench-simulator", "ajayalle-portfolio", "map-bookstore-frontend"):
     assert f"https://github.com/ajayalle/{project}" in text, f"Missing project link: {project}"
 print("Profile README structure and link syntax checks passed. No third-party dependencies.")

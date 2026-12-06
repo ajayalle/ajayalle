@@ -1,11 +1,11 @@
 # Repository presentation settings
 
-These are proposed settings, not changes to GitHub's About fields. Keep existing names until the repository owner can coordinate redirects and update links. All five repositories currently have working repository references under their existing names.
+The three project renames and the current repository descriptions/topics were verified on December 6, 2026. The descriptions and topics below are suggestions, not necessarily the exact applied settings. The table records the previous and current names.
 
-| Current name | Suggested name | Website |
+| Previous name | Current name | Website |
 | --- | --- | --- |
-| ajayalle | Keep | https://ajayalle.vercel.app |
-| ajayalle-portfolio | Keep | https://ajayalle.vercel.app |
+| ajayalle | ajayalle | https://ajayalle.vercel.app |
+| ajayalle-portfolio | ajayalle-portfolio | https://ajayalle.vercel.app |
 | student_performance_analytics | student-performance-analytics | Leave blank until a hosted dashboard exists |
 | EDUNET | battery-test-bench-simulator | Leave blank until a verified Streamlit deployment exists |
 | ai-workshop | map-bookstore-frontend | https://ai-workshop-beige.vercel.app |
@@ -49,4 +49,4 @@ Check each repository's Settings → General → Repository name. Rename one rep
 
 All five repositories currently lack an explicit license. Obtain confirmation of original authorship, training and assignment terms, and contributor consent before selecting a license. MIT is a possible choice for independently owned source code if broad reuse is desired. Third-party documents, images, book assets and student records require separate consideration. Do not treat public repository visibility as an open-source license.
 
-The proposed hosted-site URLs come from existing repository metadata and README content; browser availability was not verified. Review the public resume and certificates, and verify the original student CSV's provenance before sharing it. The demo fixture proposed in the analytics repository contains explicitly fictional records.
+The proposed hosted-site URLs come from existing repository metadata and README content; browser availability was not verified. Review the public resume and certificates, and verify the original student CSV's provenance before sharing it. The demo fixture in the analytics repository contains explicitly fictional records.
